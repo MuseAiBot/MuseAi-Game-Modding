@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this project, please cite it as below."
+type: software
+title: MuseAi-Game-Modding
+version: 0.1.0
+date-released: 2026-12-10
+abstract: "Meta-GBA — a static, patch-only landing site and docs hub for careful personal experiments with legally owned GBA ROMs."
+authors:
+  - name: MuseAiBot
+    affiliation: Muse AI
+    orcid: ""
+repository-code: "https://github.com/MuseAiBot/MuseAi-Game-Modding"
+url: "https://museaibot.github.io/MuseAi-Game-Modding/"
+license: MIT
+keywords:
+  - game
+  - modding
+  - muse-ai
+  - museaibot
