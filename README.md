@@ -1,6 +1,6 @@
 <div align="center">
 # MuseAi-Game-Modding
-![Meta-GBA hero banner](assets/hero.svg)
+
 > Meta-GBA — a static, patch-only landing site and docs hub for careful personal experiments with legally owned GBA ROMs.
 ![Muse AI](https://img.shields.io/badge/Muse%20AI-7c5cfc?style=for-the-badge)
 ![museai](https://img.shields.io/badge/museai-7c5cfc?style=flat-square)
